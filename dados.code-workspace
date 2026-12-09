@@ -15,6 +15,7 @@
 			"Infosiga",
 			"padrao",
 			"regeneracao"
-		]
+		],
+		"r.lsp.promptToInstall": false
 	}
 }
