@@ -25,10 +25,10 @@ $AppName = 'Infosiga'
 $Branch = 'main'
 $Mode = 'static'
 $Slug = 'infosiga'
-$PublicUrl = 'https://56.125.163.194/sigma-apps/infosiga/'
+$PublicUrl = 'https://56.125.163.194/sigma-apps/infosiga'
 $HubDir = '/home/ubuntu/local-github-vm'   # checkout do PLI Hub na VM
 $CheckUrls = @(
-    'https://56.125.163.194/sigma-apps/infosiga/',
+    'https://56.125.163.194/sigma-apps/infosiga',
     'https://56.125.163.194/sigma-apps/infosiga/assets/infosiga-icone-app-192.png',
     'https://56.125.163.194/sigma-apps/infosiga/manifest.webmanifest'
 )
